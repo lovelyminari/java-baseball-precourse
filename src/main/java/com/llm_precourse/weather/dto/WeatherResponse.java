@@ -15,4 +15,6 @@ public class WeatherResponse {
     private final String condition;
     private final double humidity;
     private final String summary;
+
+    private final String recommendedClothes;
 }

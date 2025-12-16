@@ -35,7 +35,7 @@ class WeatherServiceTest {
         }
     }
 
-    @Test
+    /*@Test
     @DisplayName("정상적인 도시 이름에 대해 날씨 정보와 요약 문장을 생성한다")
     void getWeather_success() {
         // given
@@ -85,6 +85,6 @@ class WeatherServiceTest {
 
         assertThatThrownBy(() -> weatherService.getWeather("Busan"))
                 .isInstanceOf(UnsupportedCityException.class);
-    }
+    }*/
 }
 

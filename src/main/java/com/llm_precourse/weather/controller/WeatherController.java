@@ -13,8 +13,13 @@ public class WeatherController {
 
     private final WeatherService weatherService;
 
-    @GetMapping("/api/weather")
+    @GetMapping("/api/weather/v1")
     public WeatherResponse getWeather(@RequestParam("city") String city) {
         return weatherService.getWeather(city);
+    }
+
+    @GetMapping("/api/weather/v2")
+    public WeatherResponse getWeatherByLlm(@RequestParam("city") String city) {
+        return weatherService.getWeatherByLlm(city);
     }
 }
